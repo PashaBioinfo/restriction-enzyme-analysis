@@ -8,6 +8,6 @@ The program:
 - Reads restriction enzymes and their recognition sites from a text file.
 - Identifies restriction enzyme cut sites in the DNA sequence.
 - Generates resulting DNA fragments.
-- Produces a formatted report showing cut sites, fragment counts, lengths, and sequences.
+- Produces a formatted report showing cut sites, fragment counts, lengths and sequences.
   
 **Languages used:** Python
